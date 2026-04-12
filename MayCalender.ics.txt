@@ -1,0 +1,626 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Church Schedule//Coptic Services//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Church Services Apr 14 - May 28 2026
+X-WR-TIMEZONE:Africa/Cairo
+BEGIN:VTIMEZONE
+TZID:Africa/Cairo
+X-LIC-LOCATION:Africa/Cairo
+BEGIN:STANDARD
+DTSTART:20241031T240000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+RRULE:FREQ=YEARLY;BYDAY=-1FRI;BYMONTH=10
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250425T240000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0300
+RRULE:FREQ=YEARLY;BYDAY=-1FRI;BYMONTH=4
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART:20260414T074500
+DTEND:20260414T101500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا يوحنا \n الشريك : أبونا كاراس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260415T064500
+DTEND:20260415T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا بيشوي \n الشريك : أبونا أنجيلوس \n  العظه : أبونا كيرلس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260416T064500
+DTEND:20260416T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا أرساني
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260416T173000
+DTEND:20260416T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا فيلوباتير \n الشريك : أبونا يوحنا
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260417T061500
+DTEND:20260417T084500
+SUMMARY:** قداس باكر مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا أرساني
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260417T073000
+DTEND:20260417T093000
+SUMMARY:* قداس الأطفال مذبح أبى سيفين
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا بيشوي \n  مساعده تناول : أبونا ميخائيل - أبونا أرساني
+LOCATION:مذبح أبى سيفين
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260417T064500
+DTEND:20260417T101500
+SUMMARY:القداس العام مذبح العذراء
+DESCRIPTION:الخديم : أبونا فيلوباتير \n الشريك : أبونا يوحنا \n  العظه : د. سمير بشرى \n  مساعده تناول : أبونا صموئيل - أبونا بيشوي
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260418T064500
+DTEND:20260418T091500
+SUMMARY:* قداس اسبوعى
+DESCRIPTION:الخديم : أبونا فيلوباتير \n الشريك : أبونا ميخائيل
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260418T173000
+DTEND:20260418T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا فيلوباتير \n الشريك : أبونا يوحنا
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260419T054500
+DTEND:20260419T081500
+SUMMARY:القداس الأول مذبح مارجرجس
+DESCRIPTION:الخديم : أبونا فيلوباتير \n الشريك : أبونا يوحنا \n  العظه : أبونا يوحنا \n  مساعده تناول : أبونا صموئيل - أبونا بيشوي
+LOCATION:مذبح مارجرجس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260419T083000
+DTEND:20260419T110000
+SUMMARY:القداس الثاني مذبح العذراء
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا بيشوي \n  العظه : أبونا صموئيل
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260419T070000
+DTEND:20260419T093000
+SUMMARY:القداس الثالث مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا كاراس \n الشريك : أبونا كيرلس \n  العظه : أبونا كاراس
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260420T054500
+DTEND:20260420T081500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا أنجيلوس \n الشريك : أبونا مينا
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260420T073000
+DTEND:20260420T093000
+SUMMARY:*** قداس تذكار الملاك ميخائيل
+DESCRIPTION:الخديم : أبونا ميخائيل
+LOCATION:مذبح الملاك ميخائيل
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260421T074500
+DTEND:20260421T101500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا كاراس \n الشريك : أبونا يوحنا
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260422T064500
+DTEND:20260422T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا بيشوي \n  العظه : أبونا أنجيلوس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260423T064500
+DTEND:20260423T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا صموئيل
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260423T173000
+DTEND:20260423T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا بيشوي
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260424T061500
+DTEND:20260424T084500
+SUMMARY:قداس باكر مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا يوحنا \n الشريك : أبونا كيرلس
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260424T073000
+DTEND:20260424T093000
+SUMMARY:قداس الأطفال مذبح أبى سيفين
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا كاراس \n  مساعده تناول : أبونا يوحنا - أبونا كيرلس
+LOCATION:مذبح أبى سيفين
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260424T064500
+DTEND:20260424T101500
+SUMMARY:القداس العام مذبح العذراء
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا بيشوي \n  العظه : أبونا صموئيل \n  مساعده تناول : أبونا أرساني - أبونا كاراس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260425T064500
+DTEND:20260425T091500
+SUMMARY:** قداس اسبوعى
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا فيلوباتير
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260425T173000
+DTEND:20260425T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا بيشوي
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260426T054500
+DTEND:20260426T081500
+SUMMARY:القداس الأول مذبح مارجرجس
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا بيشوي \n  العظه : أبونا صموئيل \n  مساعده تناول : أبونا أرساني - أبونا كاراس
+LOCATION:مذبح مارجرجس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260426T083000
+DTEND:20260426T110000
+SUMMARY:القداس الثاني مذبح العذراء
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا كاراس \n  العظه : أبونا أرساني
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260426T070000
+DTEND:20260426T093000
+SUMMARY:القداس الثالث مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا فيلوباتير \n الشريك : أبونا يوحنا \n  العظه : أبونا يوحنا
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260427T054500
+DTEND:20260427T081500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا مينا \n الشريك : أبونا أنجيلوس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260428T074500
+DTEND:20260428T101500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا يوحنا \n الشريك : أبونا كاراس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260429T064500
+DTEND:20260429T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا أنجيلوس \n الشريك : أبونا كيرلس \n  العظه : أبونا بيشوي
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260430T064500
+DTEND:20260430T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا أرساني
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260430T173000
+DTEND:20260430T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا كاراس
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260501T061500
+DTEND:20260501T084500
+SUMMARY:* قداس باكر مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا بيشوي \n الشريك : أبونا ميخائيل
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260501T073000
+DTEND:20260501T093000
+SUMMARY:* قداس الأطفال مذبح أبى سيفين
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا فيلوباتير \n  مساعده تناول : أبونا بيشوي - أبونا ميخائيل
+LOCATION:مذبح أبى سيفين
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260501T064500
+DTEND:20260501T101500
+SUMMARY:القداس العام مذبح العذراء
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا كاراس \n  العظه : أبونا أرساني \n  مساعده تناول : أبونا كيرلس - أبونا فيلوباتير
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260502T064500
+DTEND:20260502T091500
+SUMMARY:* قداس اسبوعى
+DESCRIPTION:الخديم : أبونا فيلوباتير \n الشريك : أبونا ميخائيل
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260502T173000
+DTEND:20260502T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا كاراس
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260503T054500
+DTEND:20260503T081500
+SUMMARY:القداس الأول مذبح مارجرجس
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا كاراس \n  العظه : أبونا أرساني \n  مساعده تناول : أبونا كيرلس - أبونا فيلوباتير
+LOCATION:مذبح مارجرجس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260503T083000
+DTEND:20260503T110000
+SUMMARY:القداس الثاني مذبح العذراء
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا فيلوباتير \n  العظه : أبونا كيرلس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260503T070000
+DTEND:20260503T093000
+SUMMARY:القداس الثالث مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا بيشوي \n  العظه : أبونا صموئيل
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260504T054500
+DTEND:20260504T081500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا أنجيلوس \n الشريك : أبونا مينا
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260505T074500
+DTEND:20260505T101500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا كاراس \n الشريك : أبونا يوحنا
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260506T064500
+DTEND:20260506T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا بيشوي \n الشريك : أبونا أنجيلوس \n  العظه : أبونا كيرلس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260507T064500
+DTEND:20260507T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا صموئيل
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260507T173000
+DTEND:20260507T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا فيلوباتير
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260508T061500
+DTEND:20260508T084500
+SUMMARY:قداس باكر مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا كاراس \n الشريك : أبونا أرساني
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260508T073000
+DTEND:20260508T093000
+SUMMARY:** قداس الأطفال مذبح أبى سيفين
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا صموئيل \n  مساعده تناول : أبونا كاراس - أبونا أرساني
+LOCATION:مذبح أبى سيفين
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260508T064500
+DTEND:20260508T101500
+SUMMARY:* القداس العام مذبح العذراء
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا فيلوباتير \n  العظه : أبونا كيرلس \n  مساعده تناول : أبونا ميخائيل - أبونا صموئيل
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260508T173000
+DTEND:20260508T180000
+SUMMARY:عشـــــــــــية العذراء
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا فيلوباتير
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260509T064500
+DTEND:20260509T091500
+SUMMARY:** قداس اسبوعى
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا فيلوباتير
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260509T173000
+DTEND:20260509T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا فيلوباتير
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260510T054500
+DTEND:20260510T081500
+SUMMARY:* القداس الأول مذبح مارجرجس
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا فيلوباتير \n  العظه : أبونا كيرلس \n  مساعده تناول : أبونا ميخائيل - أبونا صموئيل
+LOCATION:مذبح مارجرجس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260510T083000
+DTEND:20260510T110000
+SUMMARY:*** القداس الثاني مذبح العذراء
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا صموئيل \n  العظه : أبونا ميخائيل
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260510T070000
+DTEND:20260510T093000
+SUMMARY:القداس الثالث مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا كاراس \n  العظه : أبونا أرساني
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260511T054500
+DTEND:20260511T081500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا مينا \n الشريك : أبونا أنجيلوس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260512T074500
+DTEND:20260512T101500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا يوحنا \n الشريك : أبونا كاراس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260513T064500
+DTEND:20260513T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا بيشوي \n  العظه : أبونا أنجيلوس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260514T064500
+DTEND:20260514T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا أرساني
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260514T173000
+DTEND:20260514T180000
+SUMMARY:** عشـــــــــــية
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا صموئيل
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260515T061500
+DTEND:20260515T084500
+SUMMARY:قداس باكر مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا فيلوباتير \n الشريك : أبونا يوحنا
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260515T073000
+DTEND:20260515T093000
+SUMMARY:قداس الأطفال مذبح أبى سيفين
+DESCRIPTION:الخديم : أبونا كاراس \n الشريك : أبونا أرساني \n  مساعده تناول : أبونا فيلوباتير - أبونا يوحنا
+LOCATION:مذبح أبى سيفين
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260515T064500
+DTEND:20260515T101500
+SUMMARY:*** القداس العام مذبح العذراء
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا صموئيل \n  العظه : أبونا ميخائيل \n  مساعده تناول : أبونا كاراس - أبونا أرساني
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260516T064500
+DTEND:20260516T091500
+SUMMARY:* قداس اسبوعى
+DESCRIPTION:الخديم : أبونا فيلوباتير \n الشريك : أبونا ميخائيل
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260516T173000
+DTEND:20260516T180000
+SUMMARY:** عشـــــــــــية
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا صموئيل
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260517T054500
+DTEND:20260517T081500
+SUMMARY:*** القداس الأول مذبح مارجرجس
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا صموئيل \n  العظه : أبونا ميخائيل \n  مساعده تناول : أبونا مينا - أبونا أرساني
+LOCATION:مذبح مارجرجس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260517T083000
+DTEND:20260517T110000
+SUMMARY:القداس الثاني مذبح العذراء
+DESCRIPTION:الخديم : أبونا مينا \n الشريك : أبونا أرساني \n  العظه : أبونا أرساني
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260517T070000
+DTEND:20260517T093000
+SUMMARY:القداس الثالث مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا كيرلس \n الشريك : أبونا فيلوباتير \n  العظه : أبونا كيرلس
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260518T054500
+DTEND:20260518T081500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا أنجيلوس \n الشريك : أبونا مينا
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260519T074500
+DTEND:20260519T101500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا كاراس \n الشريك : أبونا يوحنا
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260520T064500
+DTEND:20260520T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا أنجيلوس \n الشريك : أبونا كيرلس \n  العظه : أبونا بيشوي
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260520T073000
+DTEND:20260520T093000
+SUMMARY:*** قداس تذكار الملاك ميخائيل
+DESCRIPTION:الخديم : أبونا ميخائيل
+LOCATION:مذبح الملاك ميخائيل
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260520T173000
+DTEND:20260520T180000
+SUMMARY:عشـــــــــــية الصعود
+DESCRIPTION:الخديم : أبونا مينا \n الشريك : أبونا أرساني
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260521T064500
+DTEND:20260521T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا أرساني \n الشريك : أبونا صموئيل \n  العظه : أبونا أرساني
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260521T173000
+DTEND:20260521T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا مينا \n الشريك : أبونا أرساني
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260522T064500
+DTEND:20260522T101500
+SUMMARY:القداس العام مذبح العذراء
+DESCRIPTION:الخديم : أبونا مينا \n الشريك : أبونا أرساني \n  العظه : د. سمير بشرى \n  مساعده تناول : أبونا يوحنا - أبونا كيرلس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260522T061500
+DTEND:20260522T084500
+SUMMARY:قداس باكر مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا بيشوي
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260522T073000
+DTEND:20260522T093000
+SUMMARY:قداس الأطفال مذبح أبى سيفين
+DESCRIPTION:الخديم : أبونا يوحنا \n الشريك : أبونا كيرلس \n  مساعده تناول : أبونا صموئيل - أبونا بيشوي
+LOCATION:مذبح أبى سيفين
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260523T064500
+DTEND:20260523T091500
+SUMMARY:** قداس اسبوعى
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا فيلوباتير
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260523T173000
+DTEND:20260523T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا مينا \n الشريك : أبونا أرساني
+LOCATION:الكنيسة
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260524T054500
+DTEND:20260524T081500
+SUMMARY:القداس الأول مذبح مارجرجس
+DESCRIPTION:الخديم : أبونا مينا \n الشريك : أبونا أرساني \n  العظه : أبونا أرساني \n  مساعده تناول : أبونا يوحنا - أبونا كيرلس
+LOCATION:مذبح مارجرجس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260524T083000
+DTEND:20260524T110000
+SUMMARY:القداس الثاني مذبح العذراء
+DESCRIPTION:الخديم : أبونا يوحنا \n الشريك : أبونا كيرلس \n  العظه : أبونا يوحنا
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260524T070000
+DTEND:20260524T093000
+SUMMARY:*** القداس الثالث مذبح الانبا كاراس
+DESCRIPTION:الخديم : أبونا ميخائيل \n الشريك : أبونا صموئيل \n  العظه : أبونا ميخائيل
+LOCATION:مذبح الانبا كاراس
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260525T054500
+DTEND:20260525T081500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا مينا \n الشريك : أبونا أنجيلوس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260526T074500
+DTEND:20260526T101500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا يوحنا \n الشريك : أبونا كاراس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260527T064500
+DTEND:20260527T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا بيشوي \n الشريك : أبونا أنجيلوس \n  العظه : أبونا كيرلس
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260528T064500
+DTEND:20260528T091500
+SUMMARY:قداس اسبوعى
+DESCRIPTION:الخديم : أبونا صموئيل \n الشريك : أبونا أرساني
+LOCATION:مذبح العذراء
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260528T173000
+DTEND:20260528T180000
+SUMMARY:عشـــــــــــية
+DESCRIPTION:الخديم : أبونا يوحنا \n الشريك : أبونا كيرلس
+LOCATION:الكنيسة
+END:VEVENT
+END:VCALENDAR
